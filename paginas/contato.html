@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Cosmos News</title>
+    <link rel="stylesheet" href="../estilos/layout.css">
+    <link rel="icon" href="../midias/favicon.ico">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="../midias/saturno.png" alt="Logotipo do Cosmos News" class="logo">
+            <h1>Cosmos News</h1>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="contato.html" class="active">Contato</a></li>
+        </ul>
+    </nav>
+
+    <div class="conteudo-container">
+        <aside>
+            <h3>Mais Lidos</h3>
+            <ul>
+                <li><a href="#">Os segredos dos Buracos Negros</a></li>
+                <li><a href="#">Telescópio James Webb tira nova foto de Saturno</a></li>
+                <li><a href="#">O que é a matéria escura?</a></li>
+            </ul>
+        </aside>
+
+        <main>
+            <section class="secao-formulario" id="areaFormulario">
+                <h2>CONTATE-NOS:</h2>
+                <form id="formContato">
+                    <div class="campo">
+                        <label for="nome">Nome*</label>
+                        <input type="text" id="nome" required placeholder="Flavia Rosa">
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="email">Email*</label>
+                        <input type="email" id="email" required placeholder="exemplo@email.com">
+                    </div>
+                    
+                    <div class="campo">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone">
+                    </div>
+
+                    <div class="campo">
+                        <label for="endereco">Endereço</label>
+                        <input type="text" id="endereco">
+                    </div>
+
+                    <div class="campo">
+                        <label for="dataNascimento">Data de Nascimento</label>
+                        <input type="date" id="dataNascimento">
+                    </div>
+
+                    <div class="campo">
+                        <label for="ondeConheceu">Onde nos conheceu?</label>
+                        <select id="ondeConheceu">
+                            <option value="Amigos">Amigos</option>
+                            <option value="Redes Sociais">Redes Sociais</option>
+                            <option value="Pesquisa Google">Pesquisa Google</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" rows="4"></textarea>
+                    </div>
+
+                    <div class="campo checkbox-inline">
+                        <input type="checkbox" id="novidades">
+                        <label for="novidades">Deseja receber novidades?</label>
+                    </div>
+
+                    <button type="button" id="btnEnviar">Enviar</button>
+                </form>
+            </section>
+
+            <section class="secao-confirmacao" id="confirmacaoDados" style="display: none;">
+                <h2>CONFIRMAÇÃO DOS DADOS</h2>
+                
+                <div class="dados-digitados">
+                    <p><strong>Nome:</strong> <span id="confNome"></span></p>
+                    <p><strong>Email:</strong> <span id="confEmail"></span></p>
+                    <p><strong>Telefone:</strong> <span id="confTelefone"></span></p>
+                    <p><strong>Data de Nascimento:</strong> <span id="confData"></span></p>
+                    <p><strong>Onde nos conheceu:</strong> <span id="confConheceu"></span></p>
+                    <p><strong>Mensagem:</strong> <span id="confMensagem"></span></p>
+                </div>
+                
+                <button type="button" id="btnConfirmar">[ CONFIRMAR ]</button>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>Copyright &copy; 2026 Cosmos News. Todos os direitos reservados.</p>
+        <div class="redes-sociais">
+            <a href="#">Instagram</a> | <a href="#">Twitter</a> | <a href="#">YouTube</a>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
